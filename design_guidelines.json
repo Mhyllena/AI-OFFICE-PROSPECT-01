@@ -1,0 +1,120 @@
+{
+  "project_name": "AI OFFICE PROSPECT",
+  "app_type": "saas_app",
+  "theme_support": "light_and_dark",
+  "typography": {
+    "font_family": "Plus Jakarta Sans Variable, sans-serif",
+    "scale_px": {
+      "display": 52,
+      "h1": 36,
+      "h2": 28,
+      "h3": 20,
+      "body": 15,
+      "caption": 13
+    }
+  },
+  "colors": {
+    "tokens": {
+      "brand_pink_vibrant": "#FF329B",
+      "brand_pink_soft": "#F4C7E1",
+      "brand_coral": "#FF626D",
+      "brand_peach": "#FFD7C1",
+      "brand_orange": "#FFAD55",
+      "brand_lilac": "#DCD2FA",
+      "brand_violet": "#8957FF",
+      "brand_blue": "#648CFF"
+    },
+    "gradients": {
+      "hero_banner": "linear-gradient(110deg, #648CFF 0%, #8957FF 30%, #FF329B 60%, #FF626D 80%, #FFAD55 100%)",
+      "sidebar_btn_light": "linear-gradient(110deg, #DCC5F3, #EDBBD6, #F4CCB6)",
+      "sidebar_btn_dark": "linear-gradient(110deg, #49335E, #63324F, #69463D)",
+      "sidebar_btn_active": "linear-gradient(110deg, #8957FF, #FF329B, #FF626D, #FFAD55)",
+      "border_accent": "linear-gradient(90deg, #8957FF, #FF329B, #FFAD55)"
+    },
+    "surfaces": [
+      {
+        "name": "page_dark",
+        "kind": "solid",
+        "bg": "#18151D",
+        "on_bg": "#F5EDF7",
+        "on_bg_muted": "#BFB1C5",
+        "roles": {
+          "border": "#493A50",
+          "accent": "#FF329B",
+          "success": "#34D399",
+          "warning": "#FFAD55",
+          "error": "#FF626D"
+        }
+      },
+      {
+        "name": "surface_dark",
+        "kind": "solid",
+        "bg": "#231E29",
+        "on_bg": "#F5EDF7",
+        "on_bg_muted": "#BFB1C5"
+      },
+      {
+        "name": "page_light",
+        "kind": "solid",
+        "bg": "#FCE5EC",
+        "on_bg": "#281D30",
+        "on_bg_muted": "#796575",
+        "roles": {
+          "border": "#E8CDD8",
+          "accent": "#FF329B",
+          "success": "#059669",
+          "warning": "#D97706",
+          "error": "#E11D48"
+        }
+      },
+      {
+        "name": "surface_light",
+        "kind": "solid",
+        "bg": "#FFF9FB",
+        "on_bg": "#281D30",
+        "on_bg_muted": "#796575"
+      },
+      {
+        "name": "hero_banner_surface",
+        "kind": "gradient",
+        "contrast_against": "#1B1736",
+        "guarantee": "scrim: linear-gradient(110deg, rgba(100,140,255,0.92), rgba(137,87,255,0.88), rgba(255,50,155,0.85), rgba(255,173,85,0.85))",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#F3E8FF"
+      }
+    ],
+    "accent": "#FF329B",
+    "on_accent": "#FFFFFF"
+  },
+  "entry_surfaces": {
+    "/": "AI Office Prospect approved workspace layout: persistent sidebar + top header + hero search/delegation banner + 3D isometric office with controls bar",
+    "/crm": "CRM dealer group pipeline: metric pills + filters + dual Kanban/List view + expandable group/dealership modal drawer",
+    "/map": "Interactive Brazil territory map: state distribution colored in pink/coral/peach + regional KPI overlay card",
+    "/agents": "AI SDR and Research team grid: role chips, capability pills, task allocation trigger and performance stats",
+    "/chat": "ChatGPT-style AI Office Prospect copilot: left session drawer + centered chat stream with contextual dealership badges",
+    "/approaches": "Commercial approach generator: multi-channel tabs (WhatsApp, Email, Call) + copy-to-clipboard cards",
+    "/crm-summary": "CRM summary history: status badges + run log table + manual re-enrichment action trigger",
+    "/agenda": "Prospecting agenda and reminders: calendar view + task checklist grouped by urgency",
+    "/marketing": "Automotive pitch deck & materials catalog: visual media cards with download and tag filters",
+    "/proposals": "Commercial proposal builder: terms configuration + live PDF preview and download",
+    "/knowledge": "AI Office Prospect knowledge repository: searchable category tree + rich-text playbook drawer",
+    "/dashboard": "Executive analytics dashboard: deal velocity, top groups by state, AI conversion rate charts",
+    "/integrations": "HubSpot/RD Station/WhatsApp/ReceitaWS integration status cards with config modal",
+    "/users": "Team management table: role dropdown, permissions toggle, invite modal",
+    "/my-office": "Personal 3D cozy office: The Sims build-mode catalog drawer + avatar customizer + decorate toggle"
+  },
+  "component_guidelines": {
+    "sidebar": "Fixed left navigation with AI Office Prospect logo, nav items with subtle gradient background and 1px border gradient, active state uses full vibrant gradient with white text",
+    "header": "Breadcrumb path on left, right-aligned Imersivo toggle, status chip, light/dark theme switch, and user logout",
+    "cards_and_panels": "Rounded-2xl with 1px border using theme tokens, subtle inset glow on hover, dense typography for data-heavy sections",
+    "tables_and_kanban": "Clean columns with status badges (badge variants matching pastel/coral/pink palette), draggable/clickable cards",
+    "threejs_viewports": "Client-rendered React Three Fiber canvases with OrbitControls, directional warm lighting, cozy isometric voxel aesthetics for 3D offices"
+  },
+  "instructions_to_main_agent": [
+    "DO NOT redesign the main layout structure: keep existing sidebar, top header, hero gradient banner, and 3D office viewport intact.",
+    "Implement all new routes seamlessly using the established visual language (Lovable-inspired pinks, corals, peaches, lilac and dark graphite/light pink surfaces).",
+    "Ensure all interactive buttons, inputs, tabs, modals, and dropdowns have data-testid attributes for automated testing.",
+    "Use @/components/ui/ components (sonner for toasts, dialog for drawers/modals, select for filters, tabs for navigation).",
+    "Maintain high contrast text readability across both light (#fce5ec base) and dark (#18151D base) modes."
+  ]
+}
