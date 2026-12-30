@@ -4,6 +4,12 @@ import { Toaster } from "@/components/ui/sonner";
 import { AuthProvider, endSession, useAuth } from "@/lib/auth";
 import Login from "@/pages/Login";
 
+// Temporary visual-preview access for screenshots. It bypasses the login gate only;
+// API operations remain protected by the backend and require a real Supabase session.
+const previewRequested = new URLSearchParams(window.location.search).get("preview") === "1";
+if (previewRequested) sessionStorage.setItem("du-preview-mode", "1");
+const PREVIEW_MODE = previewRequested || sessionStorage.getItem("du-preview-mode") === "1";
+
 const Office = lazy(() => import("@/pages/Office"));
 const MyOffice = lazy(() => import("@/pages/MyOffice"));
 const Research = lazy(() => import("@/pages/Research"));
@@ -28,6 +34,7 @@ const Wait = ({ text }: { text: string }) => <div className="flex min-h-screen i
 function Guard({ children }: { children: ReactNode }) {
   const { session, loading, member, memberError } = useAuth();
   const loc = useLocation();
+  if (PREVIEW_MODE) return <Suspense fallback={<Wait text="Carregando…" />}>{children}</Suspense>;
   if (loading) return <Wait text="Carregando sessão…" />;
   if (!session) return <Navigate to="/login" replace state={{ from: loc.pathname }} />;
   if (memberError) return <Wait text="Não foi possível validar sua sessão. Atualize a página." />;
